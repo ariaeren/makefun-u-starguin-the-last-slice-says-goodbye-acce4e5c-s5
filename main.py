@@ -3,9 +3,8 @@
 speech of the last pizza slice to /output/entry.txt (<=200 chars)."""
 import os
 
-LINE = ("Goodbye number two, said with grace: you reheated me once, "
-        "so this bite is just the paperwork. I knew the fridge would "
-        "bring you back. Men always do.")
+LINE = ("Goodbye #2, said with grace: this bite is just paperwork. "
+        "The fridge knew you'd return.")
 
 def main() -> None:
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
